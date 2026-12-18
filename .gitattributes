@@ -1,5 +1,4 @@
-geo_results/*.html linguist-generated=true
 
-*.html linguist-generated=true
-*.html linguist-generated=true
-*.html linguist-detectable=false
+# Exclude generated geographic maps from language statistics
+*.html linguist-generated
+*.htm linguist-generated
