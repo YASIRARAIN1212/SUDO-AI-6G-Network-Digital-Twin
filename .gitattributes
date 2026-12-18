@@ -1,3 +1,5 @@
 geo_results/*.html linguist-generated=true
 
 *.html linguist-generated=true
+*.html linguist-generated=true
+*.html linguist-detectable=false
