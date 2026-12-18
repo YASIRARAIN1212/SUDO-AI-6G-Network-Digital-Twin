@@ -1,0 +1,108 @@
+{
+    "geographic_coverage": {
+        "frequency_hz": 3500000000.0,
+        "bandwidth_hz": 20000000.0,
+        "power_dbm_per_tower": 40,
+        "area_size_m": 400,
+        "cell_size_m": 5,
+        "samples_per_tx": 1000000,
+        "rss_threshold_dbm": -95,
+        "sinr_threshold_db": 0,
+        "total_outdoor_cells": 3560,
+        "rss_coverage": 99.63483146067416,
+        "sinr_coverage": 99.63483146067416,
+        "joint_coverage": 99.63483146067416,
+        "below_threshold_percentage": 0.36516853932583615
+    },
+    "geographic_optimization": {
+        "candidate_count": 8,
+        "configurations_tested": 28,
+        "baseline_coverage": 99.91573033707866,
+        "optimized_coverage": 100.0,
+        "improvement_pp": 0.08426966292134352,
+        "best_tower_1": 7,
+        "best_tower_2": 8,
+        "tower_1_position": [
+            0.0,
+            -140.0,
+            50.0
+        ],
+        "tower_2_position": [
+            0.0,
+            140.0,
+            50.0
+        ],
+        "frequency_hz": 3500000000.0,
+        "power_dbm_per_tower": 40,
+        "rss_threshold_dbm": -95,
+        "sinr_threshold_db": 0,
+        "runtime_seconds": 1.4541673999992781
+    },
+    "frequency_analysis": {
+        "frequencies_tested": [
+            3.5,
+            7.0,
+            15.0,
+            28.0
+        ],
+        "random_seeds": [
+            42,
+            43
+        ],
+        "total_experiments": 8,
+        "best_frequency_ghz": 3.5,
+        "best_joint_coverage": 99.83127109111362,
+        "baseline_joint_coverage": 99.83127109111362,
+        "power_dbm_per_tower": 40,
+        "bandwidth_mhz": 20,
+        "cell_size_m": 10,
+        "samples_per_tower": 500000,
+        "runtime_seconds": 37.712306599998556
+    },
+    "research_validation": {
+        "friis_validation": {
+            "frequency_ghz": 3.5,
+            "power_dbm": 40,
+            "mae_db": 0.019256250606270568,
+            "rmse_db": 0.027232312679366304,
+            "bias_db": 0.009544807908048241,
+            "maximum_error_db": 0.13215763225633737,
+            "sampled_percentage": 100.0,
+            "valid_cells": 376
+        },
+        "convergence_difference_pp": 0.0,
+        "random_seed_difference_pp": 0.0,
+        "convergence_cell_comparison": {
+            "matched_cells": 889,
+            "coverage_disagreement_percent": 0.0,
+            "median_rss_difference_db": 0.07493378254319794
+        },
+        "random_seed_cell_comparison": {
+            "matched_cells": 889,
+            "coverage_disagreement_percent": 0.0,
+            "median_rss_difference_db": 0.038331876749666094
+        },
+        "total_runtime_seconds": 18.346017500000016,
+        "urban_validation_experiments": 4
+    },
+    "environment": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "operating_system": "Windows",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+        "package_versions": {
+            "sionna": "2.2.1",
+            "sionna-rt": "2.2.1",
+            "mitsuba": "3.9.1",
+            "drjit": "1.5.0",
+            "torch": "2.15.0",
+            "numpy": "2.5.5",
+            "pandas": "3.1.2",
+            "streamlit": "1.68.0",
+            "folium": "1.0.0",
+            "plotly": "7.2.0",
+            "pyproj": "3.8.0",
+            "shapely": "2.2.0"
+        }
+    }
+}

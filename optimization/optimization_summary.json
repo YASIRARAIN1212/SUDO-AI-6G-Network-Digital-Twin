@@ -1,0 +1,16 @@
+{
+    "baseline_position": [
+        8.5,
+        21,
+        40
+    ],
+    "recommended_position": [
+        8.5,
+        21.0,
+        50.0
+    ],
+    "baseline_coverage": 68.96875,
+    "optimized_coverage": 88.078125,
+    "improvement": 19.109375,
+    "frequency_ghz": 3.5
+}

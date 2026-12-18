@@ -1,0 +1,15 @@
+{
+    "frequency_hz": 3500000000.0,
+    "bandwidth_hz": 20000000.0,
+    "power_dbm_per_tower": 40,
+    "area_size_m": 400,
+    "cell_size_m": 5,
+    "samples_per_tx": 1000000,
+    "rss_threshold_dbm": -95,
+    "sinr_threshold_db": 0,
+    "total_outdoor_cells": 3560,
+    "rss_coverage": 99.63483146067416,
+    "sinr_coverage": 99.63483146067416,
+    "joint_coverage": 99.63483146067416,
+    "below_threshold_percentage": 0.36516853932583615
+}

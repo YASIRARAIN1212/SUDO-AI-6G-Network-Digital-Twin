@@ -1,0 +1,11 @@
+62: # 3. SPLIT DATA BY SCENARIO
+65: groups = data["scenario_id"].unique()
+75:     data.scenario_id.isin(train_groups)
+79:     data.scenario_id.isin(val_groups)
+83:     data.scenario_id.isin(test_groups)
+86: print("Training scenarios:", len(train_groups))
+87: print("Validation scenarios:", len(val_groups))
+88: print("Testing scenarios:", len(test_groups))
+474:     "training_scenarios": [
+477:     "validation_scenarios": [
+480:     "test_scenarios": [

@@ -1,0 +1,10 @@
+{
+    "frequency_ghz": 3.5,
+    "power_dbm": 40,
+    "mae_db": 0.019256250606270568,
+    "rmse_db": 0.027232312679366304,
+    "bias_db": 0.009544807908048241,
+    "maximum_error_db": 0.13215763225633737,
+    "sampled_percentage": 100.0,
+    "valid_cells": 376
+}

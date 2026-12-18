@@ -1,0 +1,24 @@
+{
+    "candidate_count": 8,
+    "configurations_tested": 28,
+    "baseline_coverage": 99.91573033707866,
+    "optimized_coverage": 100.0,
+    "improvement_pp": 0.08426966292134352,
+    "best_tower_1": 7,
+    "best_tower_2": 8,
+    "tower_1_position": [
+        0.0,
+        -140.0,
+        50.0
+    ],
+    "tower_2_position": [
+        0.0,
+        140.0,
+        50.0
+    ],
+    "frequency_hz": 3500000000.0,
+    "power_dbm_per_tower": 40,
+    "rss_threshold_dbm": -95,
+    "sinr_threshold_db": 0,
+    "runtime_seconds": 1.4541673999992781
+}

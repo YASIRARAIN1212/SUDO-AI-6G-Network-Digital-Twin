@@ -1,0 +1,4 @@
+Configuration,TX_Antennas,RX_Antennas,Average_Effective_Rank
+1x1,1,1,1.0
+2x2,2,2,1.0
+4x4,4,4,1.0859375

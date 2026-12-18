@@ -1,0 +1,21 @@
+{
+    "frequencies_tested": [
+        3.5,
+        7.0,
+        15.0,
+        28.0
+    ],
+    "random_seeds": [
+        42,
+        43
+    ],
+    "total_experiments": 8,
+    "best_frequency_ghz": 3.5,
+    "best_joint_coverage": 99.83127109111362,
+    "baseline_joint_coverage": 99.83127109111362,
+    "power_dbm_per_tower": 40,
+    "bandwidth_mhz": 20,
+    "cell_size_m": 10,
+    "samples_per_tower": 500000,
+    "runtime_seconds": 37.712306599998556
+}
