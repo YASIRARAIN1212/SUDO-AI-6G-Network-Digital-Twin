@@ -1,0 +1,43 @@
+# Python virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Large generated datasets
+advanced_dataset/*.csv
+dataset/*.csv
+
+# Temporary model checkpoints
+*.ckpt
+
+# Testing cache
+.pytest_cache/
